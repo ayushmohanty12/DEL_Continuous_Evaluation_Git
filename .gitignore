@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+venv/
+.env
+*.pyc
+Question 2/data/
